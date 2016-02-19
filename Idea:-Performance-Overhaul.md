@@ -1,4 +1,4 @@
-## To a performance overhaul before `1.0` of Celluloid.
+## Performance overhaul before `1.0` of Celluloid.
 
 > **Type:** Performance Tuning
 
