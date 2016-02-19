@@ -2,6 +2,8 @@ We are approaching version `1.0` of several libraries in our suite of tools. You
 
 If you need help understanding any of these ideas, or want something clarified, don't hesitate to [get in contact](https://github.com/celluloid/GSoC/wiki/Communication) with us. We would really appreciate your help!
 
+> **Reminder:** These are just our own ideas, and some of the requests we've gotten from our community. If you have your own ideas, you are free to propose those instead!
+
 ## We recommend...
 
 * [Performance Overhaul](https://github.com/celluloid/GSoC/wiki/Idea:-Performance-Overhaul)
