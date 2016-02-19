@@ -7,41 +7,23 @@ If you need help understanding any of these ideas, or want something clarified, 
 ## We recommend...
 
 * [Performance Overhaul](https://github.com/celluloid/GSoC/wiki/Idea:-Performance-Overhaul)
-
 * Implement: [Multiplexers](https://github.com/celluloid/GSoC/wiki/Idea:-Multiplexers)
-
 * [Deadlock Intervention](https://github.com/celluloid/GSoC/wiki/Idea:-Deadlock-Intervention)
-
 * [Turbo-Mode for jRuby](https://github.com/celluloid/GSoC/wiki/Idea:-Turbo-Mode)
-
 * [Monitoring Console](https://github.com/celluloid/GSoC/wiki/Idea:-Monitoring-Console)
-
 * [Supervision Strategies](https://github.com/celluloid/GSoC/wiki/Idea:-Supervision-Strategies)
-
 * Implement: [Circuit Breaker](https://github.com/celluloid/GSoC/wiki/Idea:-Circuit-Breaker)
-
 * Implement: [Expect Message](https://github.com/celluloid/GSoC/wiki/Idea:-Expect-Message)
-
 * [Dynamic Pools](https://github.com/celluloid/GSoC/wiki/Idea:-Dynamic-Pools)
-
 * Perform [CZMQ Upgrade](https://github.com/celluloid/GSoC/wiki/Idea:-CZMQ-Upgrade)
-
 * [Lattice Sprint](https://github.com/celluloid/GSoC/wiki/Idea:-Lattice-Sprint)
-
 * New [IMAP Server](https://github.com/celluloid/GSoC/wiki/Idea:-IMAP-Server)
-
 * New [Reel Features](https://github.com/celluloid/GSoC/wiki/Idea:-Reel-Features)...
-
   * [Session Handler][5]
-
   * [Multipart Parsing][4]
-
   * Implement: [HTTP/2][3]
-
 * New [DCell Features](https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features)...
-
   * [Leader Election/Services for DCell][1]
-
   * [Gossip/Paxos for DCell][2]
 
 [1]: https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features#leader-electionservices-for-dcell
