@@ -23,8 +23,8 @@ If you need help understanding any of these ideas, or want something clarified, 
   * [Multipart Parsing][4]
   * Implement: [HTTP/2][3]
 * New [DCell Features](https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features)...
-  * [Leader Election/Services for DCell][1]
-  * [Gossip/Paxos for DCell][2]
+  * [Leader Election/Services][1]
+  * [Gossip/Paxos][2]
 
 [1]: https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features#leader-electionservices
 [2]: https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features#gossippaxos
