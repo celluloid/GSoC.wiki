@@ -2,7 +2,7 @@ We are approaching version `1.0` of several libraries in our suite of tools. You
 
 If you need help understanding any of these ideas, or want something clarified, don't hesitate to [get in contact](https://github.com/celluloid/GSoC/wiki/Communication) with us. We would really appreciate your help!
 
-> **Reminder:** These are just our own ideas, and some of the requests we've gotten from our community. If you have your own ideas, you are free to propose those instead!
+> **Reminder:** These are just our ideas, and some of the requests we've gotten from our community. If you have your own ideas, you are free to propose those instead!
 
 ## We recommend...
 
@@ -26,8 +26,8 @@ If you need help understanding any of these ideas, or want something clarified, 
   * [Leader Election/Services for DCell][1]
   * [Gossip/Paxos for DCell][2]
 
-[1]: https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features#leader-electionservices-for-dcell
-[2]: https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features#gossippaxos-for-dcell
+[1]: https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features#leader-electionservices
+[2]: https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features#gossippaxos
 [3]: https://github.com/celluloid/GSoC/wiki/Idea:-Reel-Features#implement-the-http2-protocol-in-reel
 [4]: https://github.com/celluloid/GSoC/wiki/Idea:-Reel-Features#multipart-parsing
 [5]: https://github.com/celluloid/GSoC/wiki/Idea:-Reel-Features#session-handler
