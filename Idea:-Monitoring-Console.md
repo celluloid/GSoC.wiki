@@ -1,6 +1,6 @@
 #### Typesafe Monitoring Clone
 
-> New System
+> **Type:** New System
 
 A dashboard of your entire Celluloid system, like [Typesafe Monitoring](http://www.typesafe.com/products/typesafe-monitoring).
 
