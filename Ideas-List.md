@@ -15,6 +15,7 @@ If you need help understanding any of these ideas, or want something clarified, 
 * [Dynamic Pools](https://github.com/celluloid/GSoC/wiki/Idea:-Dynamic-Pools)
 * Perform [CZMQ Upgrade](https://github.com/celluloid/GSoC/wiki/Idea:-CZMQ-Upgrade)
 * Implement: [HTTP/2](https://github.com/celluloid/GSoC/wiki/Idea:-HTTP-2)
+* [Lattice Sprint](https://github.com/celluloid/GSoC/wiki/Idea:-Lattice-Sprint)
 * New [IMAP Server](https://github.com/celluloid/GSoC/wiki/Idea:-IMAP-Server)
 * New [DCell Features](https://github.com/celluloid/GSoC/wiki/Ideas:-DCell-Features)...
   * [Leader Election/Services for DCell][1]
