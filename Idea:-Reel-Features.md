@@ -8,7 +8,7 @@ Add a session handler to Reel, with a concurrent hash of hashes.
 
 ---
 
-## Multipart-form Parsing
+## Multipart Parsing
 
 > **Type:** New Feature
 
