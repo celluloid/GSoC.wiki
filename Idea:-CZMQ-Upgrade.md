@@ -1,4 +1,4 @@
-## Implement `CZMQ` in `Celluloid::ZMQ`, replacing `ffi-rzmq`.
+## Implement `CZMQ`, replacing `ffi-rzmq`.
 
 > **Type:** Refactoring
 
