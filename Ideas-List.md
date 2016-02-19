@@ -4,7 +4,7 @@ Table of Contents:
 
 * [Performance Overhaul](https://github.com/celluloid/GSoC/wiki/Idea:-Performance-Overhaul)
 
-* [Implement Multiplexers](https://github.com/celluloid/GSoC/wiki/Idea:-Multiplexers)
+* Implement: [Multiplexers](https://github.com/celluloid/GSoC/wiki/Idea:-Multiplexers)
 
 * [Deadlock Intervention](https://github.com/celluloid/GSoC/wiki/Idea:-Deadlock-Intervention)
 
@@ -14,9 +14,9 @@ Table of Contents:
 
 * [Supervision Strategies](https://github.com/celluloid/GSoC/wiki/Idea:-Supervision-Strategies)
 
-* Implement [Circuit Breaker](https://github.com/celluloid/GSoC/wiki/Idea:-Circuit-Breaker)
+* Implement: [Circuit Breaker](https://github.com/celluloid/GSoC/wiki/Idea:-Circuit-Breaker)
 
-* Implement [Expect Message][https://github.com/celluloid/GSoC/wiki/Idea:-Expect-Message]
+* Implement: [Expect Message](https://github.com/celluloid/GSoC/wiki/Idea:-Expect-Message)
 
 * [Dynamic Pools](https://github.com/celluloid/GSoC/wiki/Idea:-Dynamic-Pools)
 
