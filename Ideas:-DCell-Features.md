@@ -1,10 +1,10 @@
-#### Leader Election/Services for DCell
+#### Leader Election/Services
 
 > **Type:** New Feature
 
 The `zk` gem implements a (semi-)robust leader election protocol that works on top of Zookeeper. This can be leveraged to allow you to run the same `DCell` service on multiple nodes and have those services elect a leader that can be used for any behavior that requires coordination.
 
-#### Gossip/Paxos for DCell
+#### Gossip/Paxos
 
 > **Type:** New Feature
 
