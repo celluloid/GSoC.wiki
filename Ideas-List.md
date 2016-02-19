@@ -42,7 +42,7 @@ If you need help understanding any of these ideas, or want something clarified, 
 
 ---
 
-#### We need a lot of refactoring and maintenance work before `1.0` is ready...
+#### We need a lot of refactoring and maintenance work before `1.0` ...
 
 To get an idea for what you can propose on your own, check out our primary issue trackers:
 
