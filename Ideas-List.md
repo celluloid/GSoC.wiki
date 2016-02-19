@@ -1,6 +1,6 @@
 We are approaching version `1.0` of several libraries in our suite of tools. Your help at this stage comes at a pivotal time in our history! Below are some ideas for projects. Each of these projects can be completed during the typical 12-week Google Summer of Code program.
 
-If you need help understanding any of these ideas, or want something clarified, don't hesitate to [get in contact](https://github.com/celluloid/GSoC/wiki/Communication) with us.
+If you need help understanding any of these ideas, or want something clarified, don't hesitate to [get in contact](https://github.com/celluloid/GSoC/wiki/Communication) with us. We would really appreciate your help.
 
 ## Table of Contents:
 
