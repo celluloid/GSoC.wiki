@@ -1,4 +1,6 @@
-The Celluloid community is always accessible, with members and contributors all around the world. In addition to getting help from mentors, students are free to use the communications channels below to make contact with us outside GitHub:
+The Celluloid community is always accessible, with members and contributors all around the world.
+
+In addition to getting help from mentors, students are free to use the communications channels below to make contact with us outside GitHub:
 
 ### Internet Relay Chat ( IRC )
 
