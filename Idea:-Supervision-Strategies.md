@@ -2,7 +2,7 @@
 
 > **Type:** New Feature
 
-> **Mentor:** [@digitalextremist](https://github.com/digitalextremist))
+> **Mentor:** [@digitalextremist](https://github.com/digitalextremist)
 
 Take the combined ideas of Erlang and Akka and synthesize supervision models for Celluloid.
 
