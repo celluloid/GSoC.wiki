@@ -1,3 +1,7 @@
+> Mentors: [@naimster](https://github.com/niamster), [@calonso](https://github.com/calonso)
+
+---
+
 #### Leader Election/Services
 
 > **Type:** New Feature
