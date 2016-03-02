@@ -2,7 +2,7 @@
 
 > **Type:** Performance Tuning
 
-> **Mentor:** [@chuckremes](https://github.com/chuckremes)
+> **Mentors:** [@chuckremes](https://github.com/chuckremes), [@ioquatix](https://github.com/ioquatix)
 
 A great deal has happened in Celluloid between version `0.13` and now `0.17.3` ... and though many features were added and API's were streamlined, performance has degraded in certain areas.
 
