@@ -2,7 +2,7 @@
 
 > Type: New System
 
-> Mentor: [@digitalextremist](https://github.com/digitalextremist)
+> Mentors: [@digitalextremist](https://github.com/digitalextremist), [@rjattrill](https://github.com/rjattrill)
 
 The `DCell` distributed actor-system is a very simple approach to actor communication, between processes and even across machine boundaries. [`ECell`](https://github.com/celluloid/ecell) takes a *strategic* approach, with many types of actors who work together in distinct ways, as clusters.
 
