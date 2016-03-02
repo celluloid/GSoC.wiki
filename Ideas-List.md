@@ -6,6 +6,7 @@ If you need help understanding any of these ideas, or want something clarified, 
 
 ## We recommend...
 
+* [Extract ECell](https://github.com/celluloid/GSoC/wiki/Idea:-Extract-ECell)
 * [Performance Overhaul](https://github.com/celluloid/GSoC/wiki/Idea:-Performance-Overhaul)
 * Implement: [Multiplexers](https://github.com/celluloid/GSoC/wiki/Idea:-Multiplexers)
 * [Deadlock Intervention](https://github.com/celluloid/GSoC/wiki/Idea:-Deadlock-Intervention)
