@@ -7,11 +7,11 @@ If you need help understanding any of these ideas, or want something clarified, 
 ## We recommend...
 
 * [Extract ECell](https://github.com/celluloid/GSoC/wiki/Idea:-Extract-ECell)
+* [Monitoring Console](https://github.com/celluloid/GSoC/wiki/Idea:-Monitoring-Console)
 * [Performance Overhaul](https://github.com/celluloid/GSoC/wiki/Idea:-Performance-Overhaul)
 * Implement: [Multiplexers](https://github.com/celluloid/GSoC/wiki/Idea:-Multiplexers)
 * [Deadlock Intervention](https://github.com/celluloid/GSoC/wiki/Idea:-Deadlock-Intervention)
 * [Turbo-Mode for jRuby](https://github.com/celluloid/GSoC/wiki/Idea:-Turbo-Mode)
-* [Monitoring Console](https://github.com/celluloid/GSoC/wiki/Idea:-Monitoring-Console)
 * [Supervision Strategies](https://github.com/celluloid/GSoC/wiki/Idea:-Supervision-Strategies)
 * Implement: [Circuit Breaker](https://github.com/celluloid/GSoC/wiki/Idea:-Circuit-Breaker)
 * Implement: [Expect Message](https://github.com/celluloid/GSoC/wiki/Idea:-Expect-Message)
