@@ -19,11 +19,3 @@ If you are unfamiliar with IRC and do not have a chat client installed and confi
 The most reliable way to get a question answered or to make an announcement is to post to the mailing list on Google Groups, here:
 
 * https://groups.google.com/forum/#!forum/celluloid-ruby
-
-### Ryver
-
-We are accessible on [Ryver](https://ryver.com) by invitation, here:
-
-* https://celluloid.ryver.com
-
-To request an invitation, ask on IRC as mentioned above, or ask [@digitalextremist](https://github.com/digitalextremist).
