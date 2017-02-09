@@ -19,3 +19,7 @@ If you are unfamiliar with IRC and do not have a chat client installed and confi
 The most reliable way to get a question answered or to make an announcement is to post to the mailing list on Google Groups, here:
 
 * https://groups.google.com/forum/#!forum/celluloid-ruby
+
+### Slack
+
+You can join [`Celluloid`](https://celluloid.slack.com) slack team for direct communications. Contact [@dilumn](https://github.com/dilumn) to join.
