@@ -16,7 +16,7 @@ If you need help understanding any of these ideas, or want something clarified, 
 * Implement: [Circuit Breaker](https://github.com/celluloid/GSoC/wiki/Idea:-Circuit-Breaker)
 * Implement: [Expect Message](https://github.com/celluloid/GSoC/wiki/Idea:-Expect-Message)
 * [Dynamic Pools](https://github.com/celluloid/GSoC/wiki/Idea:-Dynamic-Pools)
-* Perform [CZMQ Upgrade](https://github.com/celluloid/GSoC/wiki/Idea:-CZMQ-Upgrade)
+* Perform [CZTop Upgrade](https://github.com/celluloid/GSoC/wiki/Idea:-CZTop-Upgrade)
 * [Lattice Sprint](https://github.com/celluloid/GSoC/wiki/Idea:-Lattice-Sprint)
 * New [IMAP Server](https://github.com/celluloid/GSoC/wiki/Idea:-IMAP-Server)
 * New [Reel Features](https://github.com/celluloid/GSoC/wiki/Idea:-Reel-Features)...
